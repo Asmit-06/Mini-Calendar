@@ -107,3 +107,16 @@ body{
        scale: 1;
     }
 }
+
+@media screen and (max-width:370px){
+   .heading{
+    font-size: 35px;
+   }
+   .header{
+    
+    padding:7px 50px;
+    /* box-shadow: 0 15px 35px rgba(0,0,0,0.2); */
+
+    
+}
+}
